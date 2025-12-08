@@ -106,7 +106,7 @@
 
 ## 🏆 Achievements
 
-- Solved **170+ problems** on platforms like LeetCode and GeeksforGeeks, focusing on Data Structures and Algorithms.
+- Solved **260+ problems** on platforms like LeetCode and GeeksforGeeks, focusing on Data Structures and Algorithms.
 - Developed multiple full-stack applications and designed intuitive user interfaces.
 
 ---
