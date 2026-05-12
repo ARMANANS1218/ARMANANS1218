@@ -35,7 +35,7 @@ and scalable architecture. Passionate about turning ideas into real-world produc
 
 ## 🌐 Portfolio & Links
 
-- 🔗 **Portfolio:** https://arman-portfolio-2.vercel.app  
+- 🔗 **Portfolio:** https://armanansari.me 
 - 📄 **Experience:** https://armanans-portfolio.netlify.app  
 - 📫 **Email:** armanansarig813@gmail.com  
 
