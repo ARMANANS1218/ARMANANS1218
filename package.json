@@ -1,0 +1,10 @@
+{
+  "name": "armanans1218",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Dynamic GitHub profile README with neofetch-style terminal card",
+  "scripts": {
+    "build": "node scripts/build-svg.js"
+  }
+}
