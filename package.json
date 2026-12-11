@@ -5,6 +5,6 @@
   "private": true,
   "description": "Dynamic GitHub profile README with neofetch-style terminal card",
   "scripts": {
-    "build": "node scripts/build-svg.js"
+    "build": "node init && node scripts/build-svg.js"
   }
 }
